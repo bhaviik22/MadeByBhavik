@@ -77,7 +77,7 @@ const HeroSection: FC<{ siteContent: unknown; isLoading?: boolean }> = ({ siteCo
                                 View my work
                                 <FaChevronDown />           
                             </a>
-                            <a href="/Bhavik_Panchal_CV.pdf" download="Bhavik_Panchal_CV.pdf" className="inline-flex items-center gap-2 border border-zinc-300 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 font-medium px-7 py-3.5 rounded-full hover:bg-zinc-50 dark:hover:bg-zinc-900 transition-colors text-sm">
+                            <a href="https://nlkiwqlvtitnstsexsga.supabase.co/storage/v1/object/public/project%20media/resume/Bhavik_Panchal_Resume.pdf?download=Bhavik_Panchal_Resume.pdf" download="Bhavik_Panchal_Resume.pdf" className="inline-flex items-center gap-2 border border-zinc-300 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 font-medium px-7 py-3.5 rounded-full hover:bg-zinc-50 dark:hover:bg-zinc-900 transition-colors text-sm">
                                 Download Resume
                             </a>                        
                         </div>
